@@ -1,1 +1,1 @@
-#+title: notes# book_managing_projects_with_gnu_make
+#+title: book_managing_projects_with_gnu_make
